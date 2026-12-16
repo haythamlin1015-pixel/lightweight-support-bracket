@@ -1,8 +1,8 @@
-# MEC203 Assignment 1 requirements
+# Bracket Design Requirements
 
 This English summary follows the 2026–27 XJTLU assignment brief and the instructor’s correction to the dynamic mass platform.
 
-## Design constraints
+## Design Constraints
 
 | Item | Requirement |
 | --- | --- |
@@ -16,7 +16,7 @@ This English summary follows the 2026–27 XJTLU assignment brief and the instru
 
 The brief recommends 0.6 mm of hole clearance for print assembly and enough space to fit the M6 fasteners.
 
-## Load cases and deliverables
+## Load Cases and Deliverables
 
 - **Static:** Support a 1 kg mass at the bucket holder.
 - **Harmonic:** Mount a 340 g mass on the dynamic platform and apply 0.3 g RMS acceleration at 20 Hz.
