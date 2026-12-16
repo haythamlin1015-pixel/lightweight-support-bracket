@@ -13,5 +13,4 @@
 
 - **Static:** A 1 kg load at the holder, 200 mm from the fixed end.
 - **Harmonic:** A 340 g payload on the platform, with 0.3 g RMS vertical base acceleration at 20 Hz.
-- **Assembly clearance:** The design brief recommends 0.6 mm of clearance for print assembly.
-
+- **Assembly clearance:** Allow 0.6 mm of clearance for print assembly.
