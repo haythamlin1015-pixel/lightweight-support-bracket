@@ -1,6 +1,6 @@
 # Lightweight Support Bracket
 
-Group 17 designed a lightweight 3D-printed ABS support bracket for XJTLU's Introductory Solid Mechanics course (MEC203). The assignment paired a static bucket-load test with a 20 Hz vibration test.
+A lightweight 3D-printed ABS support bracket for XJTLU's Introductory Solid Mechanics course (MEC203). The assignment paired a static bucket-load test with a 20 Hz vibration test.
 
 ## Design Versions
 
